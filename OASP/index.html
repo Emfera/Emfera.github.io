@@ -1,9 +1,9 @@
 <!doctype html><html lang="de"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>OASP</title>
-<style>:root{--bg:#F4EFE4;--panel:#fffdf8;--line:#ddd3c0;--text:#2B2622;--muted:#6b6158;--acc:#B98A32;--acc-text:#2B2622} @media (prefers-color-scheme: dark){:root{--bg:#2B2622;--panel:#37312c;--line:#4a423b;--text:#F4EFE4;--muted:#c9bfae;--acc:#B98A32;--acc-text:#2B2622}} body{margin:0;background:var(--bg);color:var(--text);font:16px/1.45 system-ui,sans-serif} main{max-width:760px;margin:0 auto;padding:16px} .logo{display:block;margin:12px 0 4px} .logo img{width:min(420px,100%);height:auto;display:block} h1{font-size:18px;margin:12px 0 2px} .sub,footer{color:var(--muted);font-size:14px;margin-bottom:16px} article{background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--line);border-radius:10px;padding:12px 14px;margin:12px 0} article.läuft{border-left-color:#E8BF3C} article.übernommen{border-left-color:#B98A32} article.verworfen{opacity:.65;border-left-color:#9ca3af} article.offen{border-left-color:#D2552E} .st{float:right;font-size:12px;border:1px solid var(--line);border-radius:99px;padding:1px 8px;color:var(--muted)} a.open{display:inline-block;margin-top:8px;padding:10px 16px;border-radius:8px;background:var(--acc);color:var(--acc-text);text-decoration:none;font-weight:600}</style></head><body><main>
+<style>:root{--bg:#F4EFE4;--panel:#fffdf8;--line:#ddd3c0;--text:#2B2622;--muted:#6b6158;--acc:#B98A32;--acc-text:#2B2622} @media (prefers-color-scheme: dark){:root{--bg:#2B2622;--panel:#37312c;--line:#4a423b;--text:#F4EFE4;--muted:#c9bfae;--acc:#B98A32;--acc-text:#2B2622}} body{margin:0;background:var(--bg);color:var(--text);font:16px/1.45 system-ui,sans-serif} main{max-width:760px;margin:0 auto;padding:16px} .logo{display:block;margin:12px 0 4px} .logo img{width:min(420px,100%);height:auto;display:block} h1{font-size:18px;margin:12px 0 2px} .sub,footer{color:var(--muted);font-size:14px;margin-bottom:16px} article{background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--line);border-radius:10px;padding:12px 14px;margin:12px 0} article.läuft{border-left-color:#E8BF3C} article.übernommen{border-left-color:#B98A32} article.verworfen{opacity:.65;border-left-color:#9ca3af} article.offen{border-left-color:#D2552E} .st{float:right;font-size:12px;border:1px solid var(--line);border-radius:99px;padding:1px 8px;color:var(--muted)} button.klein{min-height:44px;padding:4px 14px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:inherit;font:inherit} a.open{display:inline-block;margin-top:8px;padding:10px 16px;border-radius:8px;background:var(--acc);color:var(--acc-text);text-decoration:none;font-weight:600}</style></head><body><main>
 <picture class="logo"><source srcset="marke/oasp-logo-quer-dunkel.svg" media="(prefers-color-scheme: dark)"><img src="marke/oasp-logo-quer.svg" alt="OASP – Archäologie | Vermessung | Dokumentation" width="420" height="140"></picture>
 <h1>Testversionen</h1>
-<div class="sub">Version 931587a · 2026-11-30</div>
+<div class="sub">Version b593143 · 2026-12-30<br><span id="offline" role="status"></span></div>
 <article class="läuft">
   <header><b>D1</b> Durchlauf: Projekt anlegen – vermessen – kontrollieren – exportieren <span class="st">läuft</span></header>
   <a class="open" href="experiments/d1-durchlauf/">Öffnen</a>
@@ -11,6 +11,10 @@
 <article class="läuft">
   <header><b>C1</b> Feldlogger-Demo mit Lageplan <span class="st">läuft</span></header>
   <a class="open" href="experiments/c1-feldlogger-demo/">Öffnen</a>
+</article>
+<article class="läuft">
+  <header><b>D2</b> Gemeinsame Oberfläche: Vorbereiten – Messen – Prüfen – Übergeben <span class="st">läuft</span></header>
+  <a class="open" href="experiments/d2-oberflaeche/">Öffnen</a>
 </article>
 <article class="läuft">
   <header><b>P1</b> Projektverwaltung: Projekt wählen und vorbereiten (Bescheid → Projekt-GeoPackage → Projektpaket) <span class="st">läuft</span></header>
@@ -29,4 +33,4 @@
   <a class="open" href="experiments/c0-webserial-logger/">Öffnen</a>
 </article>
 <footer>© 2026 Martin Fera. Alle Rechte vorbehalten. Kartendaten der Verwaltungsgrenzen: BEV, CC BY 4.0.</footer>
-</main></body></html>
+</main><script type="module">import{anzeigen as e}from"./experiments/d3-start-ohne-netz/lib/offline.mjs";e(document.getElementById("offline"),{knopfklasse:"klein"});</script></body></html>
